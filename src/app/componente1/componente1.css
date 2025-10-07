@@ -1,0 +1,7 @@
+.container {
+
+  background-color: black;
+  color: white; /* para que se vea el texto */
+
+  padding: 20px;
+}

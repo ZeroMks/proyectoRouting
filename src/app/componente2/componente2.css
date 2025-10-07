@@ -1,0 +1,7 @@
+:host {
+  display: block;
+  background-color: pink;
+  color: white; /* para que se vea el texto */
+  min-height: 100vh; /* ocupa toda la pantalla */
+  padding: 20px;
+}

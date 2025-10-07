@@ -1,0 +1,21 @@
+<link rel="stylesheet" href="./componente4.css">
+<div class="container">
+<div style="background-color: lightyellow; padding: 20px;">
+  <h2>Formulario</h2>
+
+  <form (ngSubmit)="enviar()" #form="ngForm">
+    <label>Correo:</label><br>
+    <input type="email" name="correo" [(ngModel)]="correo" required><br><br>
+
+    <label>Contraseña:</label><br>
+    <input type="password" name="contrasena" [(ngModel)]="contrasena" required><br><br>
+
+    <button type="submit">Enviar</button>
+  </form>
+
+  <div *ngIf="enviado">
+    <p><strong>Correo:</strong> {{ correo }}</p>
+    <p><strong>Contraseña:</strong> {{ contrasena }}</p>
+  </div>
+</div>
+</div>
